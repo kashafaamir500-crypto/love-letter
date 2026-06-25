@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For Someone Special ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(to bottom, #ffd6e7, #fff);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 100px;
+            overflow: hidden;
+        }
+
+        h1 {
+            color: #ff4081;
+            font-size: 3em;
+        }
+
+        p {
+            font-size: 1.3em;
+            max-width: 700px;
+            margin: auto;
+            color: #444;
+        }
+
+        .heart {
+            position: fixed;
+            color: red;
+            font-size: 25px;
+            animation: fall 5s linear infinite;
+        }
+
+        @keyframes fall {
+            from {
+                transform: translateY(-100px);
+            }
+            to {
+                transform: translateY(100vh);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<h1>💖 For Someone Special 💖</h1>
+
+<p>
+My dearest,<br><br>
+You are one of the most amazing people in my life.
+Your smile brightens my day, and your presence makes everything better.
+Thank you for being you. 🌹<br><br>
+
+I hope this little surprise reminds you how special you are.
+❤️
+</p>
+
+<script>
+for(let i=0;i<30;i++){
+    let heart=document.createElement("div");
+    heart.innerHTML="❤️";
+    heart.className="heart";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.animationDuration=(3+Math.random()*4)+"s";
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
